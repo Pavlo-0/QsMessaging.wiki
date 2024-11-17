@@ -5,7 +5,7 @@ The sender can send a message to other services with a single line of code.
 On the receiver side, an interface needs to be implemented. A handler class that implements this interface contains a method that gets called automatically when a message is delivered.
 To determine the correct handler class, QsMessaging uses the message model’s type and namespace, which must match exactly.
 
-![image](https://github.com/user-attachments/assets/276c29f2-a692-45fd-ba7c-3a753c242882)
+![image](https://github.com/user-attachments/assets/515af00f-fccf-47fa-b995-3774850bd3a0)
 
 To minimize code, QsMessaging automatically registers all necessary handlers in the Dependency Injection (DI) container, so you don’t need to worry about it. It also handles the RabbitMQ connection setup and manages all required subscriptions for you, ensuring everything works seamlessly without additional configuration.
 
