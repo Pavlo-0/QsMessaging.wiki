@@ -1,0 +1,24 @@
+# Strategy "Message-Event"
+
+Messages sent to recipients do not have an expiration. If the queue exists (created by the recipient upon startup), the message will remain in the queue until it is consumed. Once a consumer processes the message, it is removed from the queue. However, if the queue is deleted or expired, all messages in it will be lost without any notification.
+
+`qsMessaging.SendMessageAsync(myMessage)`
+
+Event Consumer:
+
+Each EventConsumer has its own dedicated queue, which remains active as long as the service (connection) is alive. Every EventConsumer receives messages from its own queue.
+
+If multiple EventConsumers are registered, each will receive and process the message independently, as they each have their own separate queue.
+
+The queue persists as long as there is an active consumer. If the service is temporarily unavailable, the queue for that consumer will be removed, and all messages in it will be lost.
+
+
+` public class EventHandler : IQseventHandler<MyMessage>`   
+` {`   
+`     public Task<bool> Consumer(MyMessage myMessage)`   
+`     {`   
+`         //My Code here`   
+`         return Task.FromResult(true);`   
+`     }`   
+` }`   
+
