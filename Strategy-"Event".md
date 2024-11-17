@@ -22,3 +22,5 @@ The queue persists as long as there is an active consumer. If the service is tem
 `     }`   
 ` }`   
 
+## When to Use:
+To notify another service about an internal event that is non-critical, can be skipped, or will be repeated in subsequent events.
