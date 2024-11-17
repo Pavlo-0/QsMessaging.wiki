@@ -19,3 +19,6 @@ The queue will persist regardless of the presence of an active consumer. If your
 `     }`   
 ` }`   
 
+## When to Use:
+To guarantee message delivery to another service.
+This is applicable in most cases.
