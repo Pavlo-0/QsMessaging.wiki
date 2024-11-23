@@ -22,6 +22,8 @@ The queue persists as long as there is an active consumer. If the service is tem
 `     }`   
 ` }`   
 
+![image](https://github.com/user-attachments/assets/3854d5e9-346b-470c-8bc4-e85ca14a01ee)
+
 ## When to Use:
 To notify another service about an internal event that is relevant only at the moment. If the service is inactive, this information is not critical and can be retrieved later when the service is back online.
 
