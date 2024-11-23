@@ -13,7 +13,7 @@ If multiple EventConsumers are registered, each will receive and process the mes
 The queue persists as long as there is an active consumer. If the service is temporarily unavailable, the queue for that consumer will be removed, and all messages in it will be lost.
 
 
-` public class EventHandler : IQseventHandler<MyMessage>`   
+` public class EventHandler : IQsEventHandler<MyMessage>`   
 ` {`   
 `     public Task<bool> Consumer(MyMessage myMessage)`   
 `     {`   
