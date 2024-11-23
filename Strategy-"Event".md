@@ -22,7 +22,7 @@ The queue persists as long as there is an active consumer. If the service is tem
 `     }`   
 ` }`   
 
-![image](https://github.com/user-attachments/assets/185f914c-d7cc-4172-b16c-629a8e696818)
+![image](https://github.com/user-attachments/assets/fe73ab55-fdf8-4755-9382-82b9c1c5deee)
 
 ## When to Use:
 To notify another service about an internal event that is non-critical, can be skipped, or will be repeated in subsequent events.
