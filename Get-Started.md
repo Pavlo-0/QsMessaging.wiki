@@ -26,6 +26,13 @@ To minimize code, QsMessaging automatically registers all necessary handlers in 
 and  
 `await host.UseQsMessaging();`
 
+4. Choose strategy   
+   
+Most common:
+[Strategy "Messaging"](https://github.com/Pavlo-0/QsMessaging/wiki/Strategy-%22Messaging%22)   
+Alternative:
+[Strategy "Event"](https://github.com/Pavlo-0/QsMessaging/wiki/Strategy-%22Event%22) , [Strategy "Message-Event"](https://github.com/Pavlo-0/QsMessaging/wiki/Strategy-%22Message%E2%80%90Event%22)
+
 
 
 
