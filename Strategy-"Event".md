@@ -13,7 +13,7 @@ If multiple EventConsumers are registered, each will receive and process the mes
 The queue persists as long as there is an active consumer. If the service is temporarily unavailable, the queue for that consumer will be removed, and any new events will not be delivered until the consumer is available again.
 
 
-` public class EventHandler : IQseventHandler<MyEvent>`   
+` public class EventHandler : IQsEventHandler<MyEvent>`   
 ` {`   
 `     public Task<bool> Consumer(MyEvent myEvent)`   
 `     {`   
