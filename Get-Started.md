@@ -1,4 +1,4 @@
-**QsMessaging** _(Quick & Simple Messaging)_ is a .NET Core 8 library that wraps RabbitMQ, providing a fast and straightforward way to implement messaging between services. QsMessaging covers common communication scenarios and patterns, encapsulating most of the boilerplate code. This approach leaves only a minimal yet powerful interface, allowing for a quick and seamless start.
+**QsMessaging** _(Quick & Simple Messaging)_ is a .NET 8 library that wraps RabbitMQ, providing a fast and straightforward way to implement messaging between services. QsMessaging covers common communication scenarios and patterns, encapsulating most of the boilerplate code. This approach leaves only a minimal yet powerful interface, allowing for a quick and seamless start.
 
 ## Approach:
 The sender can send a message to other services with a single line of code.
