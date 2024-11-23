@@ -19,6 +19,8 @@ The queue will persist regardless of the presence of an active consumer. If your
 `     }`   
 ` }`   
 
+![image](https://github.com/user-attachments/assets/41c5ff67-8abd-4cb2-872b-513bd1911bdb)
+
 ## When to Use:
 To guarantee message delivery to another service.
 This is applicable in most cases.
