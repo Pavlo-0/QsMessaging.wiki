@@ -1,3 +1,5 @@
+**QsMessaging** is a .NET Core 8 library designed to work with RabbitMQ. It simplifies setting up messaging systems between services, providing a quick and easy way to integrate messaging into applications. QsMessaging abstracts most of the boilerplate code and common communication patterns, leaving a minimal interface that makes it easy and fast to use. It is ideal for projects where rapid messaging integration is needed without having to deal with the complexities of low-level message handling.
+
 
 1. [Get Started](https://github.com/Pavlo-0/QsMessaging/wiki/Get-Started)
 2. [Strategy "Messaging"](https://github.com/Pavlo-0/QsMessaging/wiki/Strategy-%22Messaging%22)
