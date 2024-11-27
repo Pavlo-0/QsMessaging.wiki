@@ -6,12 +6,12 @@
 
 ## Interfaces
 
-[IQsMessaging Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessaging-Interface)
-[IQsMessagingConnectionManager Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConnectionManager-Interface)
+[IQsMessaging Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessaging-Interface)   
+[IQsMessagingConnectionManager Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConnectionManager-Interface)   
 
 ## Handlers
-[IQsMessageHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessageHandler-Interface)
-[IQsEventHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsEventHandler-Interface)
+[IQsMessageHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessageHandler-Interface)   
+[IQsEventHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsEventHandler-Interface)   
 
-[IQsMessagingPublishErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingPublishErrorHandler-TMessage--Interface)
-[IQsMessagingConsumerErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConsumerErrorHandler-Interface)
+[IQsMessagingPublishErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingPublishErrorHandler-TMessage--Interface)   
+[IQsMessagingConsumerErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConsumerErrorHandler-Interface)   
