@@ -19,6 +19,8 @@ The queue will persist regardless of the presence of an active consumer. If your
 `     }`   
 ` }`   
 
+Consumer: [IQsMessageHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessageHandler-Interface)   
+
 ![image](https://github.com/user-attachments/assets/f2ba129c-0b67-4ed4-b903-f218e8d52bf3)
 
 ## When to Use:
