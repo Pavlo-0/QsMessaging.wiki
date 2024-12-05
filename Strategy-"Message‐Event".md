@@ -22,6 +22,8 @@ The queue persists as long as there is an active consumer. If the service is tem
 `     }`   
 ` }`   
 
+Consumer: [IQsEventHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsEventHandler-Interface)   
+
 ![image](https://github.com/user-attachments/assets/3854d5e9-346b-470c-8bc4-e85ca14a01ee)
 
 ## When to Use:
