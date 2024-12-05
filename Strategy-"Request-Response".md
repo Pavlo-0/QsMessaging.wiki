@@ -82,6 +82,8 @@ async Task ExampleUsage(IQsMessaging messaging)
 }
 ```
 
+Consumer: [IQsRequestResponseHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsRequestResponseHandler-TRequest,-TResponse-)   
+
 ### Remarks
 
 - **Message Delivery**:
