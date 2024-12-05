@@ -14,6 +14,7 @@
 
 ## Handlers
 [IQsMessageHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessageHandler-Interface)   
+[IQsRequestResponseHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsRequestResponseHandler-TRequest,-TResponse-)   
 [IQsEventHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsEventHandler-Interface)   
 
 [IQsMessagingConsumerErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConsumerErrorHandler-Interface)   
