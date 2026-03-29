@@ -11,6 +11,7 @@ The `IQsRequestResponseHandler<TRequest, TResponse>` interface is designed for i
 
 3. **Automatic Registration**:
    - Implementations of this interface are automatically registered as transient services in the DI container via `QsMessaging`, so you don’t need to manually add them.
+   - Handlers support constructor injection for your own services (for example repositories, domain services, and logging).
 
 ### Example Implementation
 Here’s an example of how you might implement this interface for handling `RRRequestAddContract` requests and returning `RRResponseAddContract` responses:
@@ -55,3 +56,51 @@ public class AddContractHandler : IQsRequestResponseHandler<RRRequestAddContract
 When the `RequestResponse` method is invoked on the `IQsMessaging` instance, this handler will be automatically discovered and used to process matching `RRRequestAddContract` requests. The framework ensures the handler gets invoked without requiring manual DI container registration.
 
 This design simplifies integration and ensures a robust messaging system with clear request-response contracts.
+
+### Example with Dependency Injection
+
+```csharp
+public interface IUserRepository
+{
+   Task<UserDto?> GetByIdAsync(Guid id);
+}
+
+public class GetUserRequest
+{
+   public Guid UserId { get; set; }
+}
+
+public class GetUserResponse
+{
+   public required string? Name { get; set; }
+   public bool Found { get; set; }
+}
+
+public class GetUserHandler : IQsRequestResponseHandler<GetUserRequest, GetUserResponse>
+{
+   private readonly IUserRepository _userRepository;
+
+   public GetUserHandler(IUserRepository userRepository)
+   {
+      _userRepository = userRepository;
+   }
+
+   public async Task<GetUserResponse> Consumer(GetUserRequest request)
+   {
+      var user = await _userRepository.GetByIdAsync(request.UserId);
+      return new GetUserResponse
+      {
+         Found = user is not null,
+         Name = user?.Name
+      };
+   }
+}
+```
+
+```csharp
+builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddQsMessaging(options => { });
+await host.UseQsMessaging();
+```
+
+`GetUserHandler` is discovered and registered automatically by `QsMessaging` as `Transient`.

@@ -17,4 +17,7 @@
 [IQsRequestResponseHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsRequestResponseHandler-TRequest,-TResponse-)   
 [IQsEventHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsEventHandler-Interface)   
 
+All handlers discovered by `QsMessaging` are registered in DI with a **Transient** lifetime.
+Handlers fully support constructor injection, so you can inject scoped/singleton/transient application services.
+
 [IQsMessagingConsumerErrorHandler Interface](https://github.com/Pavlo-0/QsMessaging/wiki/IQsMessagingConsumerErrorHandler-Interface)   
